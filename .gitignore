@@ -40,5 +40,7 @@ yarn-error.*
 /ios
 /android
 node_modules_old/
-progress.md
 .claude/
+
+# Markdown files
+*.md
